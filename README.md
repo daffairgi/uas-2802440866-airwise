@@ -39,7 +39,7 @@ AIRWISE analyzes Singapore's historical PM2.5 data from 2023–2024 to identify 
 
 ## Dashboard
 
-**Live Dashboard:** https://airwise-singapore.streamlit.app/
+**Live Dashboard:** https://airwise-uas-2802440866.streamlit.app/
 
 The dashboard consists of three pages:
 
